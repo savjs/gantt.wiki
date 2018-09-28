@@ -12,6 +12,10 @@
 2. 显示头部时间刻度（根据当前日期动态显示）
 3. 甘特图面板，以纯 DIV 和 SVG 各实现一个版本，最终选取一个方案
 
+效果图参考：
+
+![](https://raw.githubusercontent.com/d-band/gantt/master/demo/image.png)
+
 ### V0.2
 
 
